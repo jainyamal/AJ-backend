@@ -1,6 +1,6 @@
 const mongoose = require('mongoose');
 mongoose
-  .connect(`mongodb://localhost:27017/${process.env.DEV_DB}`)
+  .connect(`${process.env.DB_URL}/${process.env.DEV_DB}`)
   .then(() => {
     console.log('DB connected');
   })
